@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>北九州 健康経営シンポジウム | 2027年2月22日（月）開催</title>
+  <meta name="description" content="経営者・人事・総務担当者様へ。2027年2月22日（月）開催「北九州 健康経営シンポジウム」公式サイト。健康経営と女性活躍・DXで、従業員が安心して働き続けられる職場へ。参加費無料。">
+
+  <!-- Google Fonts: Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#00A8B5',
+              dark: '#007A87',
+              light: '#E3F6F8',
+              soft: '#F3F9FA',
+            },
+            navy: {
+              DEFAULT: '#12263A',
+              light: '#2C4257',
+            },
+            accent: {
+              DEFAULT: '#F26430',
+              hover: '#D9501E',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+          },
+          boxShadow: {
+            'card': '0 4px 20px -4px rgba(18, 38, 58, 0.08)',
+            'soft': '0 10px 30px -10px rgba(18, 38, 58, 0.10)',
+            'cta': '0 8px 20px -4px rgba(242, 100, 48, 0.45)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --brand-primary: #00A8B5;
+      --brand-dark: #007A87;
+      --text-navy: #12263A;
+      --bg-soft: #F3F9FA;
+      --accent-cta: #F26430;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      color: var(--text-navy);
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+      line-height: 1.75;
+    }
+
+    /* スクロールフェードインアニメーション */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ヒーローセクション背景 */
+    .hero-bg {
+      background: linear-gradient(160deg, #FFFFFF 0%, #F3F9FA 55%, #E3F6F8 100%);
+      position: relative;
+    }
+    .hero-pattern {
+      background-image: radial-gradient(rgba(0, 168, 181, 0.14) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    /* CTAボタンのホバーリフト効果 */
+    .btn-cta {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+    .btn-cta:hover {
+      transform: translateY(-2px);
+    }
+
+    /* 固定ヘッダー分のスクロール余白 */
+    section[id] {
+      scroll-margin-top: 76px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand selection:text-white">
+
+  <!-- ==================== 1. Sticky Top Header ==================== -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-shadow duration-300">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16 sm:h-[72px] gap-3">
+        <!-- Left: Badge & Compact Event Title -->
+        <a href="#" class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 group focus:outline-none">
+          <span class="inline-block w-fit bg-brand-light text-brand-dark text-[10px] sm:text-xs font-bold px-2.5 py-0.5 rounded-full border border-brand/25">
+            経営者・人事・総務担当者様へ
+          </span>
+          <span class="text-sm sm:text-base font-extrabold text-navy tracking-tight group-hover:text-brand-dark transition-colors">
+            北九州 健康経営シンポジウム
+          </span>
+        </a>
+
+        <!-- Right: CTA Button -->
+        <a href="https://forms.gle/KFYUk9RVdxHx5a2Y8" target="_blank" rel="noopener noreferrer"
+           class="btn-cta shrink-0 inline-flex items-center gap-1.5 bg-accent hover:bg-accent-hover text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-2.5 rounded-full shadow-cta">
+          <span>今すぐ申し込む（無料）</span>
+          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 hidden sm:inline" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-16 sm:pt-[72px]">
+
+    <!-- ==================== 2. Hero Section ==================== -->
+    <section class="hero-bg hero-pattern pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-brand/10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+        <!-- Top Label Badge -->
+        <div class="mb-5 reveal">
+          <span class="inline-flex items-center gap-2 bg-brand text-white text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full shadow-sm tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-white"></span>
+            北九州 健康経営シンポジウム
+          </span>
+        </div>
+
+        <!-- Main H1 Headline -->
+        <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-extrabold text-navy leading-[1.35] tracking-tight mb-5 reveal">
+          健康経営と女性活躍・DXで、<br class="hidden sm:inline">従業員が安心して働き続けられる職場へ
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-sm sm:text-lg text-navy-light font-bold leading-relaxed mb-9 sm:mb-10 reveal">
+          〜「啓発」から「実践」へ。現場の視点・経営の視点・無料DXツールで始める第一歩〜
+        </p>
+
+        <!-- Prominent Event Summary Box (Inspired by Flyer) -->
+        <div class="bg-white rounded-2xl border-2 border-brand/30 shadow-soft p-6 sm:p-8 max-w-3xl mx-auto mb-9 text-center reveal">
+          <!-- Date & Time -->
+          <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-navy mb-2">
+            <span class="text-2xl sm:text-4xl font-extrabold tracking-tight text-brand-dark">2027.2.22</span>
+            <span class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-navy text-white text-sm sm:text-base font-bold">月</span>
+            <span class="text-xl sm:text-3xl font-extrabold tracking-tight flex items-center gap-1.5 sm:ml-2">
+              <span>13:30</span>
+              <span class="text-brand text-base sm:text-xl">▶</span>
+              <span>16:30</span>
+            </span>
+          </div>
+
+          <!-- Sub-info -->
+          <p class="text-xs sm:text-sm font-bold text-navy-light bg-brand-soft inline-block px-4 py-1.5 rounded-full mb-5">
+            13:15 開場予定 ｜ 参加費：<span class="text-brand-dark">無料</span>（事前申込制）
+          </p>
+
+          <!-- Venue -->
+          <div class="pt-4 border-t border-slate-100 text-xs sm:text-sm text-navy">
+            <p class="font-extrabold text-sm sm:text-base mb-0.5">
+              会場：九州ヒューマンメディア創造センター（マルチメディアホール）
+            </p>
+            <p class="text-slate-600">
+              北九州市八幡東区東田1-5-7（JR八幡駅から徒歩5分）
+            </p>
+          </div>
+        </div>
+
+        <!-- Primary CTA Button -->
+        <div class="reveal">
+          <a href="https://forms.gle/KFYUk9RVdxHx5a2Y8" target="_blank" rel="noopener noreferrer"
+             class="btn-cta inline-flex items-center justify-center gap-2.5 bg-accent hover:bg-accent-hover text-white text-base sm:text-lg font-extrabold px-8 sm:px-12 py-4 sm:py-5 rounded-full shadow-cta w-full sm:w-auto">
+            <span>参加申し込みはこちら（無料・Googleフォーム）</span>
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. こんなお悩み、抱えていませんか？ ==================== -->
+    <section id="issues" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-10 sm:mb-12 reveal">
+          <span class="inline-block text-xs font-extrabold tracking-widest text-brand uppercase mb-2">CHECKLIST</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy">こんなお悩み、抱えていませんか？</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 reveal">
+          <div class="bg-brand-soft rounded-2xl p-5 sm:p-6 border border-brand/15 shadow-sm flex items-start gap-3.5">
+            <span class="w-7 h-7 rounded-full bg-brand text-white flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm" aria-hidden="true">✔</span>
+            <p class="text-sm sm:text-base font-bold text-navy leading-relaxed">
+              従業員の健康管理を始めたいけれど、コストや手間がかけられない
+            </p>
+          </div>
+
+          <div class="bg-brand-soft rounded-2xl p-5 sm:p-6 border border-brand/15 shadow-sm flex items-start gap-3.5">
+            <span class="w-7 h-7 rounded-full bg-brand text-white flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm" aria-hidden="true">✔</span>
+            <p class="text-sm sm:text-base font-bold text-navy leading-relaxed">
+              健康診断の結果をどう活かせばいいかわからず、福利厚生止まりになっている
+            </p>
+          </div>
+
+          <div class="bg-brand-soft rounded-2xl p-5 sm:p-6 border border-brand/15 shadow-sm flex items-start gap-3.5">
+            <span class="w-7 h-7 rounded-full bg-brand text-white flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm" aria-hidden="true">✔</span>
+            <p class="text-sm sm:text-base font-bold text-navy leading-relaxed">
+              女性特有の健康課題（ウィメンズヘルス）や、子育て・介護世代のキャリア継続にどう向き合えばいいかわからない
+            </p>
+          </div>
+
+          <div class="bg-brand-soft rounded-2xl p-5 sm:p-6 border border-brand/15 shadow-sm flex items-start gap-3.5">
+            <span class="w-7 h-7 rounded-full bg-brand text-white flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm" aria-hidden="true">✔</span>
+            <p class="text-sm sm:text-base font-bold text-navy leading-relaxed">
+              「個人の感覚」に頼りがちな体調・メンタル管理をデータ化し、生産性向上や離職防止につなげたい
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. 開催趣旨 ==================== -->
+    <section id="purpose" class="py-16 sm:py-20 bg-brand-soft border-y border-slate-200/70">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 reveal">
+        <div class="text-center mb-10">
+          <span class="inline-block text-xs font-extrabold tracking-widest text-brand uppercase mb-2">PURPOSE</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy">開催趣旨</h2>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-card border border-slate-100 space-y-5 text-sm sm:text-base text-slate-700 leading-loose">
+          <p class="text-base sm:text-lg font-extrabold text-navy leading-relaxed border-l-4 border-brand pl-4">
+            健康経営は、単なる福利厚生ではありません。<br>
+            5年後・10年後を見据え、「従業員の健康も会社の資産」と捉える重要な経営戦略です。
+          </p>
+
+          <p>
+            昨年12月4日に開催したシンポジウムでは、参加希望企業の<strong class="text-brand-dark bg-brand-light px-1.5 py-0.5 rounded">約7割が「これから健康経営に取り組みたい」</strong>と回答するなど、北九州地域においても従業員の健康づくりへの関心が急速に高まっています。
+          </p>
+
+          <p>
+            今回の2月22日シンポジウムは、健康経営を<strong class="text-navy">「啓発」から「実践」へ</strong>と一歩進める場として企画しました。医療・リハビリの専門職による「ウィメンズヘルス（現場の視点）」、女性活躍やDXを実践する「経営者の視点」、そして初期費用ゼロで健康データを可視化できる「無料DXツールの紹介」という3つのアプローチを掛け合わせます。
+          </p>
+
+          <p>
+            従業員が<strong class="text-navy">「今日はちょっときつい」</strong>と安心して言い合える職場風土をつくり、誰もがいきいきと働き続けられる組織への第一歩を、ぜひ本シンポジウムから始めてください。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. 当日のプログラム ==================== -->
+    <section id="program" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-12 reveal">
+          <span class="inline-block text-xs font-extrabold tracking-widest text-brand uppercase mb-2">PROGRAM</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mb-2">当日のプログラム</h2>
+          <p class="text-sm text-slate-500 font-medium">2027年2月22日（月） 13:30〜16:30（13:15開場予定）</p>
+        </div>
+
+        <div class="space-y-8">
+
+          <!-- Block 1: 13:30〜 -->
+          <article class="bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden reveal">
+            <div class="bg-brand-soft px-6 py-4 border-b border-slate-200/80 flex flex-wrap items-center gap-3">
+              <span class="inline-block bg-brand text-white text-sm sm:text-base font-extrabold px-4 py-1 rounded-full">13:30〜</span>
+              <span class="text-xs sm:text-sm font-bold text-brand-dark bg-white px-3 py-1 rounded-full border border-brand/20">現場の視点・ウィメンズヘルス</span>
+            </div>
+            <div class="p-6 sm:p-8">
+              <h3 class="text-lg sm:text-xl font-extrabold text-navy mb-4">
+                健康経営とウィメンズヘルス（現場の視点）
+              </h3>
+              <div class="bg-slate-50 rounded-xl p-4 mb-4 border border-slate-100">
+                <p class="text-xs font-bold text-slate-500 mb-1.5">登壇者</p>
+                <ul class="space-y-1 text-sm sm:text-base font-bold text-navy">
+                  <li>・田中 比呂子 氏（看護師・助産師）</li>
+                  <li>・伊東 育未 氏（作業療法士）</li>
+                </ul>
+              </div>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                女性特有のライフステージや心身の健康課題に対し、医療・リハビリの現場目線から職場での具体的なサポートや配慮のポイントを解説します。
+              </p>
+            </div>
+          </article>
+
+          <!-- Block 2: 14:00〜 -->
+          <article class="bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden reveal">
+            <div class="bg-brand-soft px-6 py-4 border-b border-slate-200/80 flex flex-wrap items-center gap-3">
+              <span class="inline-block bg-brand text-white text-sm sm:text-base font-extrabold px-4 py-1 rounded-full">14:00〜</span>
+              <span class="text-xs sm:text-sm font-bold text-brand-dark bg-white px-3 py-1 rounded-full border border-brand/20">メインパネルディスカッション（経営者の視点）</span>
+            </div>
+            <div class="p-6 sm:p-8">
+              <h3 class="text-lg sm:text-xl font-extrabold text-navy mb-6">
+                パネルディスカッション（経営者の視点）<br class="sm:hidden">〜健康経営と女性活躍＆DXについて〜
+              </h3>
+
+              <!-- 2-Column Speaker Profile Cards -->
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Card 1: 田中 裕弓 氏 -->
+                <div class="bg-brand-soft/60 rounded-2xl p-5 sm:p-6 border border-slate-200/80 flex flex-col">
+                  <div class="flex items-center gap-4 mb-4">
+                    <!-- 同じフォルダに tanaka.png を配置すると自動で表示されます -->
+                    <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden shrink-0 shadow-sm border-2 border-white bg-gradient-to-br from-navy to-navy-light relative">
+                      <img src="tanaka.png" alt="田中 裕弓 氏"
+                           class="w-full h-full object-cover object-top"
+                           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                      <div style="display: none;" class="w-full h-full items-center justify-center text-white/90" aria-hidden="true">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5zm0 2c-3.866 0-7 2.239-7 5v2h14v-2c0-2.761-3.134-5-7-5z"/>
+                        </svg>
+                      </div>
+                    </div>
+                    <div>
+                      <p class="text-xs font-bold text-brand-dark">株式会社リョーワ</p>
+                      <h4 class="text-lg font-extrabold text-navy">田中 裕弓 <span class="text-xs font-medium text-slate-500">氏</span></h4>
+                      <p class="text-xs font-bold text-navy-light">代表取締役</p>
+                    </div>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-600 leading-relaxed flex-1">
+                    油圧機器の総合メンテナンス事業を基盤に、AI外観検査システムなど現場発のDX事業を展開（経済産業省DXセレクション2022準グランプリ受賞）。「働くことが生きがいと健康維持につながる」という信念のもと、健康経営優良法人（中小規模法人部門）として健診受診・禁煙推進に取り組むほか、女性や子育て・介護世代がキャリアを継続しやすい職場環境を構築している。
+                  </p>
+                </div>
+
+                <!-- Card 2: 井上 浩明 氏 -->
+                <div class="bg-brand-soft/60 rounded-2xl p-5 sm:p-6 border border-slate-200/80 flex flex-col">
+                  <div class="flex items-center gap-4 mb-4">
+                    <!-- 同じフォルダに inoue.png を配置すると自動で表示されます -->
+                    <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden shrink-0 shadow-sm border-2 border-white bg-gradient-to-br from-navy to-navy-light relative">
+                      <img src="inoue.png" alt="井上 浩明 氏"
+                           class="w-full h-full object-cover object-top"
+                           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                      <div style="display: none;" class="w-full h-full items-center justify-center text-white/90" aria-hidden="true">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5zm0 2c-3.866 0-7 2.239-7 5v2h14v-2c0-2.761-3.134-5-7-5z"/>
+                        </svg>
+                      </div>
+                    </div>
+                    <div>
+                      <p class="text-xs font-bold text-brand-dark">社会福祉法人みのり会</p>
+                      <h4 class="text-lg font-extrabold text-navy">井上 浩明 <span class="text-xs font-medium text-slate-500">氏</span></h4>
+                      <p class="text-xs font-bold text-navy-light">施設長</p>
+                    </div>
+                  </div>
+                  <p class="text-xs sm:text-sm text-slate-600 leading-relaxed flex-1">
+                    「特別養護老人ホーム 安雲拓心苑」（福岡県築上郡上毛町）開設時より勤務。2021年4月に同施設長に就任。「ご利用者とスタッフがひとつの家族のように心を開き、笑顔で過ごせる施設づくり」を掲げ、地域に開かれた福祉の運営に尽力。質の高い介護ケアの土台は「職員が心身ともに健康で、いきいきと働き続けられる環境」にあるとの考えから、健康経営にも注力。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Block 3: 15:30〜 -->
+          <article class="bg-white rounded-2xl border-2 border-brand/30 shadow-card overflow-hidden reveal">
+            <div class="bg-brand-soft px-6 py-4 border-b border-brand/20 flex flex-wrap items-center gap-3">
+              <span class="inline-block bg-brand-dark text-white text-sm sm:text-base font-extrabold px-4 py-1 rounded-full">15:30〜</span>
+              <span class="text-xs sm:text-sm font-bold text-brand-dark bg-white px-3 py-1 rounded-full border border-brand/20">DXツール紹介・実践アプローチ</span>
+            </div>
+            <div class="p-6 sm:p-8">
+              <h3 class="text-lg sm:text-xl font-extrabold text-navy mb-4">
+                健康経営×DX 無料で利用できる健康経営ツールの紹介
+              </h3>
+              <div class="bg-slate-50 rounded-xl p-4 mb-5 border border-slate-100">
+                <p class="text-xs font-bold text-slate-500 mb-1">登壇者</p>
+                <p class="text-sm sm:text-base font-bold text-navy">
+                  三賀山 史朗 氏（株式会社リライブ ／ 健康経営DX推進コンソーシアム）
+                </p>
+              </div>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6">
+                「従業員の健康管理を始めたいけれど、コストや手間がかけられない」「健診結果をどう活かせばいいかわからない」――これまで「個人の感覚」に頼りがちだった従業員の体調やメンタル、身体のケアを「データ」で手軽に可視化し、生産性向上や離職防止につなげる健康経営DXの最新アプローチをご紹介します。初期費用ゼロ・無料で導入できるデジタルツールやアプリの実例（出退勤時の気分・疲労感を記録する「お天気勤怠」や、プレゼンティーイズム・労働損失の可視化など）を交えながら、忙しい現場でも無理なく続けられる健康づくりの第一歩を解説します。
+              </p>
+
+              <!-- Miniature UI Mockup Card: 健康経営DX 可視化ダッシュボード（イメージ） -->
+              <div class="bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-2.5 border-b border-slate-200">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-brand"></span>
+                    <span class="text-xs sm:text-sm font-extrabold text-navy">健康経営DX 可視化ダッシュボード（イメージ）</span>
+                  </div>
+                  <span class="text-[10px] font-bold text-brand-dark bg-brand-light px-2.5 py-0.5 rounded-full">FREE DX TOOL PREVIEW</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+                  <!-- Panel 1: 体調不良・不調発生率 (Donut Chart SVG) -->
+                  <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                    <p class="text-[11px] font-bold text-slate-500 mb-3">体調不良・不調発生率</p>
+                    <div class="flex items-center justify-around gap-2">
+                      <!-- 67% Donut -->
+                      <div class="text-center">
+                        <svg viewBox="0 0 36 36" class="w-16 h-16 mx-auto">
+                          <path class="text-slate-100" stroke="currentColor" stroke-width="4" fill="none"
+                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                          <path class="text-accent" stroke="currentColor" stroke-width="4" stroke-dasharray="67, 100" stroke-linecap="round" fill="none"
+                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                          <text x="18" y="20.5" class="fill-navy font-extrabold" font-size="8.5" text-anchor="middle">67%</text>
+                        </svg>
+                        <p class="text-[10px] font-bold text-navy mt-1">業務に影響あり</p>
+                      </div>
+                      <!-- 50% Donut -->
+                      <div class="text-center">
+                        <svg viewBox="0 0 36 36" class="w-16 h-16 mx-auto">
+                          <path class="text-slate-100" stroke="currentColor" stroke-width="4" fill="none"
+                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                          <path class="text-brand" stroke="currentColor" stroke-width="4" stroke-dasharray="50, 100" stroke-linecap="round" fill="none"
+                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                          <text x="18" y="20.5" class="fill-navy font-extrabold" font-size="8.5" text-anchor="middle">50%</text>
+                        </svg>
+                        <p class="text-[10px] font-bold text-navy mt-1">欠勤経験あり</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Panel 2: プレゼンティーイズムによる労働損失推計 -->
+                  <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                    <div>
+                      <p class="text-[11px] font-bold text-slate-500 mb-1">プレゼンティーイズム労働損失推計</p>
+                      <p class="text-base font-extrabold text-navy mb-2.5">
+                        515.4<span class="text-[11px] font-bold text-slate-500 ml-0.5">万円 / 年</span>
+                      </p>
+                    </div>
+                    <div class="space-y-2">
+                      <div>
+                        <div class="flex justify-between text-[10px] font-bold text-navy mb-0.5">
+                          <span>腰痛</span><span class="text-accent">高</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                          <div class="h-full bg-accent rounded-full" style="width: 85%;"></div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="flex justify-between text-[10px] font-bold text-navy mb-0.5">
+                          <span>首・肩の痛み</span><span class="text-brand-dark">中</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                          <div class="h-full bg-brand rounded-full" style="width: 65%;"></div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="flex justify-between text-[10px] font-bold text-navy mb-0.5">
+                          <span>頭痛・疲労感</span><span class="text-slate-500">中</span>
+                        </div>
+                        <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                          <div class="h-full bg-brand/60 rounded-full" style="width: 45%;"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Panel 3: 不調・痛みの部位マップ (Silhouette SVG) -->
+                  <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                    <p class="text-[11px] font-bold text-slate-500 mb-2">不調・痛みの部位マップ</p>
+                    <div class="flex items-center justify-center gap-3">
+                      <svg viewBox="0 0 80 120" class="w-20 h-28 shrink-0" aria-label="身体の痛み部位シルエット">
+                        <!-- 人体シルエット -->
+                        <circle cx="40" cy="18" r="10" fill="#E2E8F0" />
+                        <path d="M24 34 C24 30 56 30 56 34 L62 66 L54 68 L50 44 L50 74 L55 114 L45 114 L40 82 L35 114 L25 114 L30 74 L30 44 L26 68 L18 66 Z" fill="#E2E8F0" />
+                        <!-- 痛みインジケーター（首・肩） -->
+                        <circle cx="40" cy="34" r="6" fill="#F26430" fill-opacity="0.35" />
+                        <circle cx="40" cy="34" r="3" fill="#F26430" />
+                        <!-- 痛みインジケーター（腰） -->
+                        <circle cx="40" cy="64" r="8" fill="#F26430" fill-opacity="0.45" />
+                        <circle cx="40" cy="64" r="3.5" fill="#F26430" />
+                        <!-- 痛みインジケーター（膝） -->
+                        <circle cx="32" cy="94" r="4.5" fill="#00A8B5" fill-opacity="0.4" />
+                      </svg>
+                      <div class="text-[10px] space-y-1.5 font-bold text-navy">
+                        <div class="flex items-center gap-1.5">
+                          <span class="w-2.5 h-2.5 rounded-full bg-accent shrink-0"></span>
+                          <span>腰・首肩に集中</span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                          <span class="w-2.5 h-2.5 rounded-full bg-brand shrink-0"></span>
+                          <span>下肢の疲労</span>
+                        </div>
+                        <p class="text-[9px] font-normal text-slate-500 leading-snug pt-1">
+                          部位別の傾向を把握し対策を最適化
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- /UI Mockup Card -->
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. 健康経営DX推進コンソーシアムの取り組み ==================== -->
+    <section id="consortium" class="py-16 sm:py-20 bg-brand-soft border-y border-slate-200/70">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+          <span class="inline-block text-xs font-extrabold tracking-widest text-brand uppercase mb-2">INITIATIVES</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy leading-snug">
+            「感覚」から「データ」へ。<br class="sm:hidden">コンソーシアムが目指す職場の変革
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+          <!-- Card 01 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-card flex flex-col">
+            <span class="text-2xl font-extrabold text-brand mb-2">01</span>
+            <h3 class="text-lg font-extrabold text-navy mb-3">経営戦略としての健康経営</h3>
+            <p class="text-sm text-slate-600 leading-relaxed flex-1">
+              単年度の施策で終わらせず、3年後・5年後を見据えて「従業員の健康も会社の資産」と捉える継続的な仕組みづくりを支援します。
+            </p>
+          </div>
+
+          <!-- Card 02 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-card flex flex-col">
+            <span class="text-2xl font-extrabold text-brand mb-2">02</span>
+            <h3 class="text-lg font-extrabold text-navy mb-3">対面支援 × デジタル可視化</h3>
+            <p class="text-sm text-slate-600 leading-relaxed flex-1">
+              理学療法士などの専門家による気づきと、出退勤時の「お天気勤怠」など負担の少ないデータ収集を掛け合わせ、不調を早期に把握します。
+            </p>
+          </div>
+
+          <!-- Card 03 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-card flex flex-col">
+            <span class="text-2xl font-extrabold text-brand mb-2">03</span>
+            <h3 class="text-lg font-extrabold text-navy mb-3">安心して働き続けられる風土へ</h3>
+            <p class="text-sm text-slate-600 leading-relaxed flex-1">
+              「今日は腰が痛い」「少しきつい」と言い合える心理的安全性の高い職場づくりを通じて、定着率向上と企業成長につなげます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. イベント詳細 ==================== -->
+    <section id="details" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-10 reveal">
+          <span class="inline-block text-xs font-extrabold tracking-widest text-brand uppercase mb-2">EVENT DETAILS</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy">イベント詳細</h2>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden reveal">
+          <dl class="divide-y divide-slate-200 text-sm sm:text-base">
+            <div class="grid grid-cols-1 sm:grid-cols-3 p-5 sm:px-8 gap-1 sm:gap-4">
+              <dt class="font-bold text-brand-dark">日時</dt>
+              <dd class="sm:col-span-2 font-bold text-navy">2027年2月22日（月） 13:30～16:30（13:15開場予定）</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 p-5 sm:px-8 gap-1 sm:gap-4 bg-brand-soft/50">
+              <dt class="font-bold text-brand-dark">会場</dt>
+              <dd class="sm:col-span-2 text-navy">
+                <p class="font-bold">九州ヒューマンメディア創造センター（マルチメディアホール）</p>
+                <p class="text-sm text-slate-600 mt-0.5">北九州市八幡東区東田1-5-7（JR八幡駅から徒歩5分）</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=九州ヒューマンメディア創造センター+北九州市八幡東区東田1-5-7"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 mt-2 text-xs sm:text-sm font-bold text-brand-dark hover:text-brand underline underline-offset-4">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  Googleマップで場所を確認する
+                </a>
+              </dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 p-5 sm:px-8 gap-1 sm:gap-4">
+              <dt class="font-bold text-brand-dark">参加費</dt>
+              <dd class="sm:col-span-2 font-extrabold text-accent">無料（事前申込制）</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 p-5 sm:px-8 gap-1 sm:gap-4 bg-brand-soft/50">
+              <dt class="font-bold text-brand-dark">対象</dt>
+              <dd class="sm:col-span-2 text-navy">北九州地域を中心とした企業の経営者・人事・総務担当者様</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 p-5 sm:px-8 gap-1 sm:gap-4">
+              <dt class="font-bold text-brand-dark">主催</dt>
+              <dd class="sm:col-span-2 text-navy font-medium">健康経営DX推進コンソーシアム</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 p-5 sm:px-8 gap-1 sm:gap-4 bg-brand-soft/50">
+              <dt class="font-bold text-brand-dark">共催</dt>
+              <dd class="sm:col-span-2 text-navy font-medium">公益財団法人 北九州産業学術推進機構（FAIS）</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 p-5 sm:px-8 gap-1 sm:gap-4">
+              <dt class="font-bold text-brand-dark">お問い合わせ</dt>
+              <dd class="sm:col-span-2 text-navy">
+                <p class="font-medium">健康経営DX推進コンソーシアム（三賀山）</p>
+                <a href="mailto:health-care@re-live1105.com" class="font-bold text-brand-dark hover:text-brand underline underline-offset-4">
+                  health-care@re-live1105.com
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. Final CTA Banner Section ==================== -->
+    <section class="py-16 sm:py-20 bg-gradient-to-br from-navy via-brand-dark to-brand text-white text-center relative overflow-hidden">
+      <div class="pointer-events-none absolute inset-0 opacity-10" style="background-image: radial-gradient(#FFFFFF 1px, transparent 1px); background-size: 24px 24px;"></div>
+      <div class="relative max-w-3xl mx-auto px-4 sm:px-6 reveal">
+        <span class="inline-block bg-white/15 border border-white/25 text-white text-xs sm:text-sm font-bold px-4 py-1 rounded-full mb-4">
+          2027年2月22日（月）13:30〜16:30
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-4">参加費無料・事前申込制</h2>
+        <p class="text-sm sm:text-base text-white/90 leading-relaxed mb-8">
+          企業の未来をつくる「健康経営×女性活躍・DX」の第一歩を、ぜひ会場でご体感ください。
+        </p>
+        <a href="https://forms.gle/KFYUk9RVdxHx5a2Y8" target="_blank" rel="noopener noreferrer"
+           class="btn-cta inline-flex items-center justify-center gap-2.5 bg-accent hover:bg-accent-hover text-white text-base sm:text-lg font-extrabold px-8 sm:px-12 py-4 sm:py-5 rounded-full shadow-xl w-full sm:w-auto">
+          <span>お申し込みはこちら（Googleフォーム）</span>
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 9. Footer ==================== -->
+  <footer class="bg-navy text-slate-400 py-8 text-center">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <p class="text-xs sm:text-sm">&copy; 健康経営DX推進コンソーシアム All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== JavaScript ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // スクロール時のヘッダーシャドウ演出
+      const header = document.getElementById('header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 12) {
+          header.classList.add('shadow-md');
+        } else {
+          header.classList.remove('shadow-md');
+        }
+      }, { passive: true });
+
+      // IntersectionObserver によるフェードインアニメーション
+      const revealElements = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.1,
+          rootMargin: '0px 0px -30px 0px'
+        });
+
+        revealElements.forEach(el => observer.observe(el));
+      } else {
+        revealElements.forEach(el => el.classList.add('is-visible'));
+      }
+    });
+  </script>
+</body>
+</html>
